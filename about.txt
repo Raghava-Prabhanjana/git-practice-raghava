@@ -1,0 +1,2 @@
+Useful Git command: git status – helps check current file changes
+
